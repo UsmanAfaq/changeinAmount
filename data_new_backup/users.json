@@ -1,0 +1,16 @@
+{
+  "oasis": {
+    "role": "accountant",
+    "company": "Oasis Studio",
+    "salt": "26e300b257f552f31cfd82b335cbaeda",
+    "password_hash": "d9e845c293b1144eb56cbdbd20bac4fb15e645c7b6b29d619679fc3c34712d53",
+    "active": true
+  },
+  "kraken": {
+    "role": "accountant",
+    "company": "Kraken Studios",
+    "salt": "8298c0fdeade9ddd7ed3d80658779019",
+    "password_hash": "ed117f6a6bdc0130612610df5729d2eafb34a96591ebbb191a2b895bb682acd3",
+    "active": true
+  }
+}
